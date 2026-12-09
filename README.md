@@ -23,7 +23,7 @@ I explore AI systems and build practical, user-focused products. My interests sp
 </p>
 
 - **Credalytix** — [Showcase](https://github.com/bhatnagar-built/Credalytix-Working-Capital-Eligibility-Calculator-showcase) · Institutional commercial credit underwriting, 100-point RAM scorecard & MPBF models
-- **EMI Health** — [Showcase](https://github.com/bhatnagar-built/emi-health-app-showcase) · [Project](https://emi-health-d408f.web.app/) · Privacy-first debt diagnostics & zero-drift loan amortization mobile app
+- **EMI Health** — [Showcase](https://github.com/bhatnagar-built/emi-health-app-showcase) · [Project](https://emi-health-d408f.web.app/) · [Google Play](https://play.google.com/store/apps/details?id=com.emihealth.emi_health_app&hl=en_IN) · Privacy-first debt diagnostics & zero-drift loan amortization mobile app
 - **CounselPro** — [Showcase](https://github.com/bhatnagar-built/counselpro-app-showcase) · Modern legal practice management suite & verified advocate matching
 - **CalStreak** — [Showcase](https://github.com/bhatnagar-built/CalStreak-Showcase) · [Web app](https://calstreak.web.app/) · [Google Play](https://play.google.com/store/apps/details?id=com.abhishekbhatnagar.calstreak) · Habit-first nutrition & consecutive streak tracking
 - **Jeevan Setu** — [Showcase](https://github.com/bhatnagar-built/jeevan-setu-app-showcase) · Privacy-first emergency blood donation platform with in-app WebRTC calling
