@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="302" viewBox="0 0 1120 302" role="img" aria-labelledby="title">
+<title id="title">Abhishek Bhatnagar — Banking and fintech</title>
+<style>
+.near{transform-origin:710px 186px;animation:flow 7s ease-in-out infinite alternate}
+.far{transform-origin:900px 160px;animation:tide 5s ease-in-out infinite alternate}
+.beam{stroke-dasharray:42 958;stroke-linecap:round;animation:travel 5.4s linear infinite}
+@keyframes travel{to{stroke-dashoffset:-1000}}
+@keyframes flow{from{transform:translate(-42px,12px) rotate(-7deg) scaleY(.82)}to{transform:translate(55px,-12px) rotate(6deg) scaleY(1.16)}}
+@keyframes tide{from{transform:translate(40px,-22px) rotate(13deg)}to{transform:translate(-50px,8px) rotate(-7deg)}}
+@media(prefers-reduced-motion:reduce){.near,.far,.beam{animation:none}}
+</style>
+<defs>
+<radialGradient id="bg" cx="86%" cy="56%" r="76%"><stop stop-color="#123b56"/><stop offset=".46" stop-color="#0c203c"/><stop offset="1" stop-color="#070f1f"/></radialGradient>
+<linearGradient id="a"><stop stop-color="#3b64ff"/><stop offset=".45" stop-color="#427eff"/><stop offset=".67" stop-color="#44e4f8"/><stop offset=".86" stop-color="#72ffcf"/><stop offset="1" stop-color="#00b5ec"/></linearGradient>
+<linearGradient id="fade"><stop stop-color="#070f1f"/><stop offset=".38" stop-color="#070f1f" stop-opacity=".95"/><stop offset=".67" stop-color="#070f1f" stop-opacity="0"/></linearGradient>
+<clipPath id="crop"><rect width="1120" height="302" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#crop)">
+<rect width="1120" height="302" fill="url(#bg)"/>
+<g fill="none" stroke-width="1.45">
+<g class="far" stroke="#5989ff" opacity=".34"><path d="M420 375 Q690 37 846 196 T1280 -180"/>
+<path d="M420 372 Q690 46 846 199 T1280 -173"/>
+<path d="M420 369 Q690 55 846 202 T1280 -166"/>
+<path d="M420 366 Q690 64 846 205 T1280 -159"/>
+<path d="M420 363 Q690 73 846 208 T1280 -152"/>
+<path d="M420 360 Q690 82 846 211 T1280 -145"/>
+<path d="M420 357 Q690 91 846 214 T1280 -138"/>
+<path d="M420 354 Q690 100 846 217 T1280 -131"/>
+<path d="M420 351 Q690 109 846 220 T1280 -124"/>
+<path d="M420 348 Q690 118 846 223 T1280 -117"/>
+<path d="M420 345 Q690 127 846 226 T1280 -110"/>
+<path d="M420 342 Q690 136 846 229 T1280 -103"/>
+<path d="M420 339 Q690 145 846 232 T1280 -96"/>
+<path d="M420 336 Q690 154 846 235 T1280 -89"/>
+<path d="M420 333 Q690 163 846 238 T1280 -82"/>
+<path d="M420 330 Q690 172 846 241 T1280 -75"/>
+<path d="M420 327 Q690 181 846 244 T1280 -68"/>
+<path d="M420 324 Q690 190 846 247 T1280 -61"/>
+<path d="M420 321 Q690 199 846 250 T1280 -54"/>
+<path d="M420 318 Q690 208 846 253 T1280 -47"/>
+<path d="M420 315 Q690 217 846 256 T1280 -40"/>
+<path d="M420 312 Q690 226 846 259 T1280 -33"/>
+<path d="M420 309 Q690 235 846 262 T1280 -26"/>
+<path d="M420 306 Q690 244 846 265 T1280 -19"/>
+<path d="M420 303 Q690 253 846 268 T1280 -12"/></g>
+<g class="near"><path d="M180 300 C480 166 570 375 760 190 S950 -87 1250 152" stroke="url(#a)" opacity="0.90"/>
+<path d="M180 301 C480 169 570 372 760 191 S950 -77 1250 144" stroke="url(#a)" opacity="0.89"/><path d="M180 301 C480 169 570 372 760 191 S950 -77 1250 144" class="beam" pathLength="1000" stroke="#c4fffa" stroke-width="2.5" style="animation-delay:-0.14285714285714285s"/>
+<path d="M180 302 C480 171 570 370 760 192 S950 -66 1250 136" stroke="url(#a)" opacity="0.87"/>
+<path d="M180 304 C480 174 570 367 760 192 S950 -56 1250 129" stroke="url(#a)" opacity="0.86"/>
+<path d="M180 305 C480 177 570 364 760 193 S950 -45 1250 121" stroke="url(#a)" opacity="0.85"/>
+<path d="M180 306 C480 179 570 361 760 194 S950 -35 1250 113" stroke="url(#a)" opacity="0.83"/>
+<path d="M180 307 C480 182 570 359 760 195 S950 -24 1250 105" stroke="url(#a)" opacity="0.82"/>
+<path d="M180 309 C480 185 570 356 760 195 S950 -14 1250 97" stroke="url(#a)" opacity="0.81"/>
+<path d="M180 310 C480 187 570 353 760 196 S950 -3 1250 90" stroke="url(#a)" opacity="0.79"/>
+<path d="M180 311 C480 190 570 350 760 197 S950 7 1250 82" stroke="url(#a)" opacity="0.78"/>
+<path d="M180 312 C480 193 570 348 760 198 S950 18 1250 74" stroke="url(#a)" opacity="0.77"/>
+<path d="M180 313 C480 196 570 345 760 198 S950 28 1250 66" stroke="url(#a)" opacity="0.75"/>
+<path d="M180 315 C480 198 570 342 760 199 S950 39 1250 58" stroke="url(#a)" opacity="0.74"/>
+<path d="M180 316 C480 201 570 339 760 200 S950 49 1250 51" stroke="url(#a)" opacity="0.73"/>
+<path d="M180 317 C480 204 570 337 760 201 S950 60 1250 43" stroke="url(#a)" opacity="0.71"/>
+<path d="M180 318 C480 206 570 334 760 201 S950 70 1250 35" stroke="url(#a)" opacity="0.70"/><path d="M180 318 C480 206 570 334 760 201 S950 70 1250 35" class="beam" pathLength="1000" stroke="#c4fffa" stroke-width="2.5" style="animation-delay:-2.142857142857143s"/>
+<path d="M180 320 C480 209 570 331 760 202 S950 81 1250 27" stroke="url(#a)" opacity="0.69"/>
+<path d="M180 321 C480 212 570 329 760 203 S950 91 1250 19" stroke="url(#a)" opacity="0.67"/>
+<path d="M180 322 C480 214 570 326 760 204 S950 102 1250 12" stroke="url(#a)" opacity="0.66"/>
+<path d="M180 323 C480 217 570 323 760 204 S950 112 1250 4" stroke="url(#a)" opacity="0.65"/>
+<path d="M180 324 C480 220 570 320 760 205 S950 123 1250 -4" stroke="url(#a)" opacity="0.63"/>
+<path d="M180 326 C480 222 570 318 760 206 S950 133 1250 -12" stroke="url(#a)" opacity="0.62"/>
+<path d="M180 327 C480 225 570 315 760 207 S950 144 1250 -20" stroke="url(#a)" opacity="0.60"/>
+<path d="M180 328 C480 228 570 312 760 207 S950 154 1250 -28" stroke="url(#a)" opacity="0.59"/>
+<path d="M180 329 C480 230 570 309 760 208 S950 165 1250 -35" stroke="url(#a)" opacity="0.58"/>
+<path d="M180 330 C480 233 570 307 760 209 S950 175 1250 -43" stroke="url(#a)" opacity="0.56"/>
+<path d="M180 332 C480 236 570 304 760 210 S950 186 1250 -51" stroke="url(#a)" opacity="0.55"/>
+<path d="M180 333 C480 238 570 301 760 210 S950 196 1250 -59" stroke="url(#a)" opacity="0.54"/>
+<path d="M180 334 C480 241 570 299 760 211 S950 207 1250 -67" stroke="url(#a)" opacity="0.52"/>
+<path d="M180 335 C480 244 570 296 760 212 S950 217 1250 -74" stroke="url(#a)" opacity="0.51"/>
+<path d="M180 337 C480 246 570 293 760 213 S950 228 1250 -82" stroke="url(#a)" opacity="0.50"/>
+<path d="M180 338 C480 249 570 290 760 213 S950 238 1250 -90" stroke="url(#a)" opacity="0.48"/>
+<path d="M180 339 C480 252 570 288 760 214 S950 249 1250 -98" stroke="url(#a)" opacity="0.47"/>
+<path d="M180 340 C480 255 570 285 760 215 S950 259 1250 -106" stroke="url(#a)" opacity="0.46"/><path d="M180 340 C480 255 570 285 760 215 S950 259 1250 -106" class="beam" pathLength="1000" stroke="#c4fffa" stroke-width="2.5" style="animation-delay:-4.714285714285714s"/>
+<path d="M180 341 C480 257 570 282 760 216 S950 270 1250 -113" stroke="url(#a)" opacity="0.44"/>
+<path d="M180 343 C480 260 570 279 760 216 S950 280 1250 -121" stroke="url(#a)" opacity="0.43"/>
+<path d="M180 344 C480 263 570 277 760 217 S950 291 1250 -129" stroke="url(#a)" opacity="0.42"/>
+<path d="M180 345 C480 265 570 274 760 218 S950 301 1250 -137" stroke="url(#a)" opacity="0.40"/>
+<path d="M180 346 C480 268 570 271 760 219 S950 312 1250 -145" stroke="url(#a)" opacity="0.39"/>
+<path d="M180 348 C480 271 570 268 760 219 S950 322 1250 -152" stroke="url(#a)" opacity="0.38"/>
+<path d="M180 349 C480 273 570 266 760 220 S950 333 1250 -160" stroke="url(#a)" opacity="0.36"/>
+<path d="M180 350 C480 276 570 263 760 221 S950 343 1250 -168" stroke="url(#a)" opacity="0.35"/></g>
+</g>
+<rect width="1120" height="302" fill="url(#fade)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<g fill="#72efd9"><path d="M51 80V69l7-5v16zm11 0V61l7-5v24zm11 0V53l7-5v32z"/>
+<text x="99" y="76" font-size="19" letter-spacing="3" font-weight="bold">BANKING &amp; FINTECH</text></g>
+<text x="47" y="166" fill="#f9fbff" font-weight="bold" font-size="65" letter-spacing="-2.6">Abhishek Bhatnagar</text>
+<text x="51" y="220" font-size="24" fill="#d4e6fa">Digital lending · Business analysis · Product development</text>
+</g></g></svg>
