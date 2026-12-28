@@ -1,44 +1,42 @@
-<p align="center">
-  <img src="./assets/hero-banner.gif" width="100%" alt="Abhishek Bhatnagar — AI Engineer and Product Builder" />
-</p>
+# Abhishek Bhatnagar
 
-<p align="center">
-  <a href="https://github.com/bhatnagar-built">
-    <img alt="Digital Equalizer // Signal Active" src="./assets/digital-equalizer.gif" width="100%" />
-  </a>
-</p>
+**Business banking · Digital lending · Business analysis · Fintech product development**
 
-## About
+[LinkedIn](https://www.linkedin.com/in/abhishek-bhatnagar-44022b131/) · [Portfolio](https://idea-into-impact.firebaseapp.com/) · [Personal projects](#what-i-build-outside-banking)
 
-I explore AI systems and build practical, user-focused products. My interests span AI applications, LLM-powered workflows, automation, product thinking and turning ideas into useful experiences.
+I’ve spent nine years in banking, including five in secured lending. My work with small and medium-sized businesses involves understanding how cash moves through a business, assessing working capital needs and coordinating with credit, legal and operations teams from proposal to disbursement.
 
-<p align="center">
-  <img src="./assets/ai-focus.svg" width="100%" alt="AI applications, LLMs and agents, automation and product building" />
-</p>
+## What I build outside banking
 
-## Selected projects
+I build independent apps with AI-assisted coding. I choose the problem, map the user journey, write the business rules and test the results against sample cases. The lending projects below explore two sides of a loan decision.
 
-<p align="center">
-  <img src="./assets/projects.svg" width="100%" alt="Selected projects: Credalytix, EMI Health, CounselPro, CalStreak, Jeevan Setu and Muscle Power" />
-</p>
+### [Credalytix](https://github.com/bhatnagar-built/Credalytix-Working-Capital-Eligibility-Calculator-showcase) · Working capital assessment
 
-- **Credalytix** — [Showcase](https://github.com/bhatnagar-built/Credalytix-Working-Capital-Eligibility-Calculator-showcase) · Institutional commercial credit underwriting, 100-point RAM scorecard & MPBF models
-- **EMI Health** — [Showcase](https://github.com/bhatnagar-built/emi-health-app-showcase) · [Project](https://emi-health-d408f.web.app/) · [Google Play](https://play.google.com/store/apps/details?id=com.emihealth.emi_health_app&hl=en_IN) · Privacy-first debt diagnostics & zero-drift loan amortization mobile app
-- **CounselPro** — [Showcase](https://github.com/bhatnagar-built/counselpro-app-showcase) · Modern legal practice management suite & verified advocate matching
-- **CalStreak** — [Showcase](https://github.com/bhatnagar-built/CalStreak-Showcase) · [Web app](https://calstreak.web.app/) · [Google Play](https://play.google.com/store/apps/details?id=com.abhishekbhatnagar.calstreak) · Habit-first nutrition & consecutive streak tracking
-- **Jeevan Setu** — [Showcase](https://github.com/bhatnagar-built/jeevan-setu-app-showcase) · Privacy-first emergency blood donation platform with in-app WebRTC calling
-- **Muscle Power** — [Showcase](https://github.com/bhatnagar-built/muscle-power-app-showcase) · Home and gym workout training application · adaptive hypertrophy & workout planner
+*What limits a business’s borrowing capacity?*
 
-## Tools & technologies
+I broke the assessment into eligibility checks, financial ratios, a 100-point risk scorecard, drawing power and collateral checks. I use sample cases to test which rules pass or fail and explain how the result was reached. This is an independent prototype.
 
-<p align="center">
-  <img src="./assets/toolkit.svg" width="100%" alt="Flutter, Dart, Firebase, Supabase, Next.js, TypeScript, SQL, Power BI, Git, Jira, Figma and Postman" />
-</p>
+### [EMI Health](https://github.com/bhatnagar-built/emi-health-app-showcase) · Repayment planning
 
-## Connect
+*What changes if I make a part-payment on my loan?*
 
-[Portfolio](https://idea-into-impact.firebaseapp.com/) · [GitHub](https://github.com/bhatnagar-built) · [LinkedIn](https://www.linkedin.com/in/abhishek-bhatnagar-44022b131/)
+I designed a flow that brings income, expenses, savings and monthly instalments together. Borrowers can compare repayment scenarios and see how a prepayment affects their loan schedule. The app keeps calculations on the device.
 
----
+[Web app](https://emi-health-d408f.web.app/) · [Google Play](https://play.google.com/store/apps/details?id=com.emihealth.emi_health_app&hl=en_IN)
 
-<p align="center"><sub>Curious by nature. Practical by design.</sub></p>
+### [CalStreak](https://github.com/bhatnagar-built/CalStreak-Showcase) · Nutrition and habits
+
+I designed the calendar, streak rules and CalPoints rewards around a daily food log. I work on details like when a day counts toward a streak and how to keep rewards consistent when someone logs food offline.
+
+[Web app](https://calstreak.web.app/) · [Google Play](https://play.google.com/store/apps/details?id=com.abhishekbhatnagar.calstreak)
+
+## Creative AI experiments
+
+I also build tools for making short videos. [YouTube Agent](https://github.com/bhatnagar-built/YouTube-Agent) takes a topic through research, script checks and rendering. [Human AI Voice](https://github.com/bhatnagar-built/human-ai-voice) turns a script into a voiceover, and [Cartoon Avatar](https://github.com/bhatnagar-built/Cartoon-Avatar) animates a portrait using the audio.
+
+**More projects** · [CounselPro](https://github.com/bhatnagar-built/counselpro-app-showcase) · [OrbitTrack](https://github.com/bhatnagar-built/orbit-track-showcase) · [Muscle Power](https://github.com/bhatnagar-built/muscle-power-app-showcase) · [Faceless Reels](https://github.com/bhatnagar-built/Free-Faceless-Reels-Setup)
+
+## Tools I use
+
+- **Product and analysis** — User flows, decision tables, acceptance criteria, SQL and Postman
+- **Apps and automation** — Flutter, Dart, TypeScript, Python, SQLite, Firebase, Supabase and FFmpeg
