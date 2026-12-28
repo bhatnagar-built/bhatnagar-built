@@ -1,4 +1,4 @@
-<img src="./assets/banking-profile.svg" width="100%" alt="Abhishek Bhatnagar — Banking and fintech | Digital lending, business analysis and product development">
+<img src="./assets/lending-flow.svg" width="100%" alt="Abhishek Bhatnagar — Banking and fintech | Digital lending, business analysis and product development">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abhishek-bhatnagar-44022b131/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
